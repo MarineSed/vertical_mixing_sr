@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+Pillow>=10.0
+
+# Optional (for high-resolution Robinson landmass projection in src/plotting/plot_fig1_site_map.py)
+# cartopy>=0.22
+# geopandas>=0.14
+# pyogrio>=0.7

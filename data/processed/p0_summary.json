@@ -1,0 +1,33 @@
+{
+  "n_sites_6band": 129,
+  "n_spatial5km_clusters": 122,
+  "n_holes_6band": 135,
+  "n_series_6band": 455,
+  "n_pairs_6band": 5749,
+  "max_window_end_6band_ka": 3848.0,
+  "paired_150_vs_125_delta": {
+    "delta_b_point": 0.11069961678935739,
+    "ratio_strict_over_loose": 1.1170593105910465,
+    "site_delta_lo95": -0.07468606115907873,
+    "site_delta_hi95": 0.26733259488952693,
+    "site_delta_p_two": 0.2503499300139972,
+    "two_delta_lo95": -0.17794450589655375,
+    "two_delta_hi95": 0.39558350833180056,
+    "two_delta_p_two": 0.5096540627514079
+  },
+  "mixed_layer_fit": {
+    "bands_used": [
+      "2_4",
+      "4_6",
+      "6_12",
+      "12_24",
+      "24_48"
+    ],
+    "L_fit_cm": 5.869757527591695,
+    "L_se_abs_cm": 3.1183222574960814,
+    "chi2_null": 7.217119000993807,
+    "chi2_fit": 3.4019581613126046,
+    "delta_chi2": 3.8151608396812025,
+    "delta_aic": 1.8151608396812025
+  }
+}

@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+
+# Keep manuscripts / drafts out of the public code & data release
+*.docx
+*.html
+
+# Large raw external archives (keep read-only locally; document via data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+*.pkl
+*.zip

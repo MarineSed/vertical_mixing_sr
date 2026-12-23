@@ -1,0 +1,189 @@
+﻿site,hole,source,doi,proxy,raw_group,group,carrier_kind,audit_note,bands,n_pairs_6band,decision
+1751075a,1751075a,PANGAEA,doi:10.1594/PANGAEA.73751,δ13C Corg [‰ PDB],d13C,composition,d13C_org,reclassified_organic_carbon_d13C,"48_96,96_192",2.0,RETAINED_RECLASSIFIED
+geob10163,geob10163,PANGAEA,doi:10.1594/PANGAEA.54599,δ13C Corg [‰ PDB],d13C,composition,d13C_org,reclassified_organic_carbon_d13C,"12_24,4_6,6_12",6.0,RETAINED_RECLASSIFIED
+geob44112,geob44112,PALMOD,https://doi.pangaea.de/10.1594/PANGAEA.831636,merged,d18O,d18O,d18O,verified_palmod_merged_benthic_d18O,6_12,1.0,RETAINED_RECLASSIFIED
+md052897,md052897,PALMOD,https://doi.pangaea.de/10.1594/PANGAEA.936747,G_ruber_d13C_per_mil_PDB,d18O,d13C,d13C,fixed_palmod_d13C_mislabeled_as_d18O,"2_4,4_6,6_12",9.0,RETAINED_RECLASSIFIED
+md982162,md982162,PANGAEA,doi:10.1594/PANGAEA.950060,St. gigas δ18O [‰ PDB],d18O,d18O,d18O,verified_planktic_foram_d18O_pangaea_taxon_typo,"4_6,6_12",14.0,RETAINED_RECLASSIFIED
+gik123296,GIK12329-6,PANGAEA,doi:10.1594/PANGAEA.104844,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123921,GIK12392-1,PANGAEA,doi:10.1594/PANGAEA.104845,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik156371,GIK15637-1,PANGAEA,doi:10.1594/PANGAEA.104846,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+tn04122gmc,TN041-22G-MC,PANGAEA,doi:10.1594/PANGAEA.116994,"SR [cm/ka] (Calculated, see reference(s))",,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+tn0414fmc,TN041-4F-MC,PANGAEA,doi:10.1594/PANGAEA.116996,"SR [cm/ka] (Calculated, see reference(s))",,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+tn0414fmc,TN041-4F-MC,PANGAEA,doi:10.1594/PANGAEA.116996,"SR [cm/ka] (see data details, Calculated,...)",,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+tn0471emc,TN047-1E-MC,PANGAEA,doi:10.1594/PANGAEA.117000,"SR [cm/ka] (Calculated, see reference(s))",,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+tn0473hmc,TN047-3H-MC,PANGAEA,doi:10.1594/PANGAEA.117001,"SR [cm/ka] (Calculated, see reference(s))",,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+tn0477bmc,TN047-7B-MC,PANGAEA,doi:10.1594/PANGAEA.117002,"SR [cm/ka] (Calculated, see reference(s))",,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+tn04116bmc,TN041-16B-MC,PANGAEA,doi:10.1594/PANGAEA.117003,"SR [cm/ka] (Calculated, see reference(s))",,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps17261,PS1726-1,PANGAEA,doi:10.1594/PANGAEA.130970,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps17301,PS1730-1,PANGAEA,doi:10.1594/PANGAEA.130971,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps17302,PS1730-2,PANGAEA,doi:10.1594/PANGAEA.130972,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps19272,PS1927-2,PANGAEA,doi:10.1594/PANGAEA.130973,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps19511,PS1951-1,PANGAEA,doi:10.1594/PANGAEA.130974,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps17252,PS1725-2,PANGAEA,doi:10.1594/PANGAEA.131508,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123921,GIK12392-1,PANGAEA,doi:10.1594/PANGAEA.134775,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+1781095a,178-1095A,PANGAEA,doi:10.1594/PANGAEA.138606,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+1781096,178-1096,PANGAEA,doi:10.1594/PANGAEA.138621,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+1781101a,178-1101A,PANGAEA,doi:10.1594/PANGAEA.138631,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik170496,GIK17049-6,PANGAEA,doi:10.1594/PANGAEA.142386,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md952039,MD95-2039,PANGAEA,doi:10.1594/PANGAEA.143170,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik167721,GIK16772-1,PANGAEA,doi:10.1594/PANGAEA.143186,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+1751084a,175-1084A,PANGAEA,doi:10.1594/PANGAEA.198765,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+lv28424,LV28-42-4,PANGAEA,doi:10.1594/PANGAEA.218135,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik230553,GIK23055-3,PANGAEA,doi:10.1594/PANGAEA.319936,SR [cm/ka] (see reference(s)),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md992339,MD99-2339,PANGAEA,doi:10.1594/PANGAEA.465021,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps24464,PS2446-4,PANGAEA,doi:10.1594/PANGAEA.54690,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps27411,PS2741-1,PANGAEA,doi:10.1594/PANGAEA.54691,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob10343,GeoB1034-3,PANGAEA,doi:10.1594/PANGAEA.54693,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+rc11210,RC11-210,PANGAEA,doi:10.1594/PANGAEA.55394,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob10163,GeoB1016-3,PANGAEA,doi:10.1594/PANGAEA.55920,SR [cm/ka] (Linear interpolated between i...),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob10163,GeoB1016-3,PANGAEA,doi:10.1594/PANGAEA.55920,SR [cm/ka] (Linear interpolated for singl...),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+151909,151-909,PANGAEA,doi:10.1594/PANGAEA.56010,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+104642b,104-642B,PANGAEA,doi:10.1594/PANGAEA.58169,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+104643a,104-643A,PANGAEA,doi:10.1594/PANGAEA.58170,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+104644a,104-644A,PANGAEA,doi:10.1594/PANGAEA.58171,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+105646a,105-646A,PANGAEA,doi:10.1594/PANGAEA.58172,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps12944,PS1294-4,PANGAEA,doi:10.1594/PANGAEA.58317,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps12955,PS1295-5,PANGAEA,doi:10.1594/PANGAEA.58318,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps12974,PS1297-4,PANGAEA,doi:10.1594/PANGAEA.58319,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps13114,PS1311-4,PANGAEA,doi:10.1594/PANGAEA.58320,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps13202,PS1320-2,PANGAEA,doi:10.1594/PANGAEA.58321,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+bofs8k,BOFS8K,PANGAEA,doi:10.1594/PANGAEA.59642,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123092,GIK12309-2,PANGAEA,doi:10.1594/PANGAEA.59644,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123104,GIK12310-4,PANGAEA,doi:10.1594/PANGAEA.59645,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123285,GIK12328-5,PANGAEA,doi:10.1594/PANGAEA.59646,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123375,GIK12337-5,PANGAEA,doi:10.1594/PANGAEA.59648,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123455,GIK12345-5,PANGAEA,doi:10.1594/PANGAEA.59649,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123472,GIK12347-2,PANGAEA,doi:10.1594/PANGAEA.59650,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik123791,GIK12379-1,PANGAEA,doi:10.1594/PANGAEA.59651,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik132891,GIK13289-1,PANGAEA,doi:10.1594/PANGAEA.59654,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik132892,GIK13289-2,PANGAEA,doi:10.1594/PANGAEA.59655,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik135191,GIK13519-1,PANGAEA,doi:10.1594/PANGAEA.59657,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik135211,GIK13521-1,PANGAEA,doi:10.1594/PANGAEA.59658,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik156273,GIK15627-3,PANGAEA,doi:10.1594/PANGAEA.59659,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik156691,GIK15669-1,PANGAEA,doi:10.1594/PANGAEA.59661,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik160172,GIK16017-2,PANGAEA,doi:10.1594/PANGAEA.59662,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik164151,GIK16415-1,PANGAEA,doi:10.1594/PANGAEA.59664,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik164571,GIK16457-1,PANGAEA,doi:10.1594/PANGAEA.59665,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik164581,GIK16458-1,PANGAEA,doi:10.1594/PANGAEA.59666,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik164582,GIK16458-2,PANGAEA,doi:10.1594/PANGAEA.59667,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik167722,GIK16772-2,PANGAEA,doi:10.1594/PANGAEA.59669,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik168672,GIK16867-2,PANGAEA,doi:10.1594/PANGAEA.59672,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik170453,GIK17045-3,PANGAEA,doi:10.1594/PANGAEA.59674,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik230652,GIK23065-2,PANGAEA,doi:10.1594/PANGAEA.59683,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik233546,GIK23354-6,PANGAEA,doi:10.1594/PANGAEA.59691,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md952012,MD95-2012,PANGAEA,doi:10.1594/PANGAEA.59703,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md952040,MD95-2040,PANGAEA,doi:10.1594/PANGAEA.59705,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps15333,PS1533-3,PANGAEA,doi:10.1594/PANGAEA.59715,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+rc13229,RC13-229,PANGAEA,doi:10.1594/PANGAEA.59733,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+su8118,SU81-18,PANGAEA,doi:10.1594/PANGAEA.59736,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+v3049,V30-49,PANGAEA,doi:10.1594/PANGAEA.59758,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik156122,GIK15612-2,PANGAEA,doi:10.1594/PANGAEA.59868,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob12073,GeoB1207-3,PANGAEA,doi:10.1594/PANGAEA.66374,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob12082,GeoB1208-2,PANGAEA,doi:10.1594/PANGAEA.66375,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob12092,GeoB1209-2,PANGAEA,doi:10.1594/PANGAEA.66376,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob14134,GeoB1413-4,PANGAEA,doi:10.1594/PANGAEA.66377,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob14141,GeoB1414-1,PANGAEA,doi:10.1594/PANGAEA.66378,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob14152,GeoB1415-2,PANGAEA,doi:10.1594/PANGAEA.66379,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob14171,GeoB1417-1,PANGAEA,doi:10.1594/PANGAEA.66380,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob14192,GeoB1419-2,PANGAEA,doi:10.1594/PANGAEA.66381,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob17293,GeoB1729-3,PANGAEA,doi:10.1594/PANGAEA.66382,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob10343,GeoB1034-3,PANGAEA,doi:10.1594/PANGAEA.66383,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob10354,GeoB1035-4,PANGAEA,doi:10.1594/PANGAEA.66384,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob10361,GeoB1036-1,PANGAEA,doi:10.1594/PANGAEA.66385,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob11015,GeoB1101-5,PANGAEA,doi:10.1594/PANGAEA.66386,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob12092,GeoB1209-2,PANGAEA,doi:10.1594/PANGAEA.66387,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob12102,GeoB1210-2,PANGAEA,doi:10.1594/PANGAEA.66388,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob12113,GeoB1211-3,PANGAEA,doi:10.1594/PANGAEA.66389,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob14056,GeoB1405-6,PANGAEA,doi:10.1594/PANGAEA.66390,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob14134,GeoB1413-4,PANGAEA,doi:10.1594/PANGAEA.66391,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob14192,GeoB1419-2,PANGAEA,doi:10.1594/PANGAEA.66392,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+90594,90-594,PANGAEA,doi:10.1594/PANGAEA.667462,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+kt057pc02,KT05-7_PC-02,PANGAEA,doi:10.1594/PANGAEA.705420,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md952040,md952040,PANGAEA,doi:10.1594/PANGAEA.737419,Δδ18O [‰],,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+1751075a,175-1075A,PANGAEA,doi:10.1594/PANGAEA.73751,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+1751082,175-1082,PANGAEA,doi:10.1594/PANGAEA.767418,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md073124,MD07-3124,PANGAEA,doi:10.1594/PANGAEA.771871,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+rc10196,RC10-196,PANGAEA,doi:10.1594/PANGAEA.772832,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ew950417pc,EW9504-17PC,PANGAEA,doi:10.1594/PANGAEA.794481,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+49408,49-408,PANGAEA,doi:10.1594/PANGAEA.79531,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+104642b,104-642B,PANGAEA,doi:10.1594/PANGAEA.79532,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+104643a,104-643A,PANGAEA,doi:10.1594/PANGAEA.79534,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+104644a,104-644A,PANGAEA,doi:10.1594/PANGAEA.79536,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+105646a,105-646A,PANGAEA,doi:10.1594/PANGAEA.79538,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+so2690ka,SO26_90KA,PANGAEA,doi:10.1594/PANGAEA.803733,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+so2658ka,SO26_58KA,PANGAEA,doi:10.1594/PANGAEA.803740,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+so353272kl,SO35/3_272KL,PANGAEA,doi:10.1594/PANGAEA.806900,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik165271,GIK16527-1,PANGAEA,doi:10.1594/PANGAEA.807871,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik165201,GIK16520-1,PANGAEA,doi:10.1594/PANGAEA.807873,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+p7,P7,PANGAEA,doi:10.1594/PANGAEA.811789,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik177472,GIK17747-2,PANGAEA,doi:10.1594/PANGAEA.815879,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik177903,GIK17790-3,PANGAEA,doi:10.1594/PANGAEA.816481,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik169952,GIK16995-2,PANGAEA,doi:10.1594/PANGAEA.823458,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik176801,GIK17680-1,PANGAEA,doi:10.1594/PANGAEA.828351,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik176811,GIK17681-1,PANGAEA,doi:10.1594/PANGAEA.829072,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik176821,GIK17682-1,PANGAEA,doi:10.1594/PANGAEA.829482,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik176822,GIK17682-2,PANGAEA,doi:10.1594/PANGAEA.829483,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+gik176841,GIK17684-1,PANGAEA,doi:10.1594/PANGAEA.829581,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+so13504sl,SO135_04SL,PANGAEA,doi:10.1594/PANGAEA.830283,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+so13505gkg,SO135_05GKG,PANGAEA,doi:10.1594/PANGAEA.830376,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md032705,MD03-2705,PANGAEA,doi:10.1594/PANGAEA.831716,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md952042,MD95-2042,PANGAEA,doi:10.1594/PANGAEA.832173,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md992303,md992303,PANGAEA,doi:10.1594/PANGAEA.840591,Δδ13C [‰ PDB] (Neogloboquadrina pachyderma s...),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+md992303,md992303,PANGAEA,doi:10.1594/PANGAEA.840591,Δδ18O [‰] (Neogloboquadrina pachyderma s...),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+m482353,M48/2_353,PANGAEA,doi:10.1594/PANGAEA.854060,SR [cm/a],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+co1260,Co1260,PANGAEA,doi:10.1594/PANGAEA.860787,SR [cm/a],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob17114,GeoB1711-4,PANGAEA,doi:10.1594/PANGAEA.863708,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob39101,GeoB3910-1,PANGAEA,doi:10.1594/PANGAEA.863711,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+knr15936,KNR159-36,PANGAEA,doi:10.1594/PANGAEA.863712,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+1671010,167-1010,PANGAEA,doi:10.1594/PANGAEA.868690,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ara2b1a,ARA2B-1A,PANGAEA,doi:10.1594/PANGAEA.868789,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+339u1385,339-U1385,PANGAEA,doi:10.1594/PANGAEA.872070,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps12442,PS1244-2,PANGAEA,doi:10.1594/PANGAEA.87431,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps12431,PS1243-1,PANGAEA,doi:10.1594/PANGAEA.87432,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps12451,PS1245-1,PANGAEA,doi:10.1594/PANGAEA.87433,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+306u1314,306-U1314,PANGAEA,doi:10.1594/PANGAEA.891147,δ18Osw [‰ SMOW] (from Shackleton 1974; Meland ...),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+306u1314,306u1314,PANGAEA,doi:10.1594/PANGAEA.891147,Δδ13C [‰ PDB] (Gradient benthic - planktonic),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+306u1313,306-U1313,PANGAEA,doi:10.1594/PANGAEA.892803,G. crassaf. δ18O [‰ PDB] (d18Osw non-IVC [VSMOW]),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+306u1313,306-U1313,PANGAEA,doi:10.1594/PANGAEA.892803,G. crassaf. δ18O [‰ PDB] (d18Osw IVC [VSMOW]),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+306u1313,306-U1313,PANGAEA,doi:10.1594/PANGAEA.892803,G. ruber δ18O [‰ PDB] (d18Osw non-IVC [VSMOW]),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+306u1313,306-U1313,PANGAEA,doi:10.1594/PANGAEA.892803,G. ruber δ18O [‰ PDB] (d18Osw IVC [VSMOW]),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+lm13kb2,LM13KB2,PANGAEA,doi:10.1594/PANGAEA.895676,SR [cm/a],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+ps930251,PS93/025-1,PANGAEA,doi:10.1594/PANGAEA.905413,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+amd021403cs,AMD0214-03CS,PANGAEA,doi:10.1594/PANGAEA.908821,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+prgl14,PRGL1-4,PANGAEA,doi:10.1594/PANGAEA.911434,SR [cm/ka] (Linear sedimentation rate),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md992348,MD99-2348,PANGAEA,doi:10.1594/PANGAEA.911439,SR [cm/ka] (Linear sedimentation rate),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md073082,MD07-3082,PANGAEA,doi:10.1594/PANGAEA.918112,δ18Osw anom [‰],,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+md073100,MD07-3100,PANGAEA,doi:10.1594/PANGAEA.918114,δ18Osw anom [‰],,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+geob90641,GeoB9064-1,PANGAEA,doi:10.1594/PANGAEA.918676,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob90691,GeoB9069-1,PANGAEA,doi:10.1594/PANGAEA.918679,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+353u1448a,353-U1448A,PANGAEA,doi:10.1594/PANGAEA.921091,δ18Osw [‰ SMOW] (O-isotopic composition of sea...),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+353u1448a,353u1448a,PANGAEA,doi:10.1594/PANGAEA.921091,Δδ18O grad [‰ PDB] (Gradient between planktic and...),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+353u1448a,353u1448a,PANGAEA,doi:10.1594/PANGAEA.921091,Δδ13C grad [‰ PDB] (Gradient between planktic and...),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+353u1448b,353u1448b,PANGAEA,doi:10.1594/PANGAEA.921091,Δδ18O grad [‰ PDB] (Gradient between planktic and...),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+353u1448b,353u1448b,PANGAEA,doi:10.1594/PANGAEA.921091,Δδ13C grad [‰ PDB] (Gradient between planktic and...),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+md0124442443,MD01-2444/2443,PANGAEA,doi:10.1594/PANGAEA.921468,δ18Osw [‰ SMOW],,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+pet09p2,PET09P2,PANGAEA,doi:10.1594/PANGAEA.921646,SR [cm/a],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md032611g,md032611g,PANGAEA,doi:10.1594/PANGAEA.923026,Δδ13C [‰ PDB] (G.ruber-G.bulloides),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+md032611g,md032611g,PANGAEA,doi:10.1594/PANGAEA.923026,Δδ18O [‰] (G.ruber-G.bulloides),,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+48401,48-401,PANGAEA,doi:10.1594/PANGAEA.925086,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+363u1482,363-U1482,PANGAEA,doi:10.1594/PANGAEA.931662,δ18Osw [‰],,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+lake850core22019,Lake850-Core2-2019,PANGAEA,doi:10.1594/PANGAEA.933325,SR [cm/a],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+lake850core22019,Lake850-Core2-2019,PANGAEA,doi:10.1594/PANGAEA.933523,SR [cm/a],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+2081264a,208-1264A,PANGAEA,doi:10.1594/PANGAEA.936700,SR [cm/ka] (Calculated using the Site 126...),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+2081264a,208-1264A,PANGAEA,doi:10.1594/PANGAEA.936700,SR [m/Ma] (Calculated using the Site 126...),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+msm443311,MSM44_331-1,PANGAEA,doi:10.1594/PANGAEA.939192,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+msm443743,MSM44_374-3,PANGAEA,doi:10.1594/PANGAEA.939205,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+geob137291,GeoB13729-1,PANGAEA,doi:10.1594/PANGAEA.940999,SR [cm/ka] (Aggradation rate),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md032614g,MD03-2614G,PANGAEA,doi:10.1594/PANGAEA.943197,δ18Osw [‰ SMOW] (VSMOW; G.truncatulinoides; ic...),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+md032614g,MD03-2614G,PANGAEA,doi:10.1594/PANGAEA.943197,δ18Osw [‰ SMOW] (VSMOW; O. universa; ice-volum...),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+md032609,MD03-2609,PANGAEA,doi:10.1594/PANGAEA.943199,δ18Osw [‰ SMOW] (VSMOW; G.truncatulinoides; ic...),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+md032609,MD03-2609,PANGAEA,doi:10.1594/PANGAEA.943199,δ18Osw [‰ SMOW] (VSMOW; O. universa; ice-volum...),,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+363u1482,363-U1482,PANGAEA,doi:10.1594/PANGAEA.948723,δ18Osw [‰ PDB],,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+6tow001ggc,6-TOW-001GGC,PANGAEA,doi:10.1594/PANGAEA.960367,"δ18Osw [‰ SMOW] (vs. VSMOW (Schmidt, 1999))",,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+md952039,MD95-2039,PANGAEA,doi:10.1594/PANGAEA.964266,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+145883b,145-883B,PANGAEA,doi:10.1594/PANGAEA.967372,SR [cm/ka],,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+339u1385a,339-U1385A,PANGAEA,doi:10.1594/PANGAEA.994035,δ18Osw [‰ SMOW],,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+339u1385a,339-U1385A,PANGAEA,doi:10.1594/PANGAEA.994035,δ18Osw std e [±],,,,derived_seawater_d18O,,,EXCLUDED_AT_SOURCE
+ol3tarvagatainuruu,OL3_Tarvagatai_Nuruu,PANGAEA,doi:10.1594/PANGAEA.997770,SR [cm/a] (Calculated),,,,sedimentation_rate_not_Sr,,,EXCLUDED_AT_SOURCE
+md233677q,md233677q,PANGAEA,doi:10.1594/PANGAEA.997827,Δδ13C [‰ PDB],,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
+md233678,md233678,PANGAEA,doi:10.1594/PANGAEA.997827,Δδ13C [‰ PDB],,,,derived_isotope_difference,,,EXCLUDED_AT_SOURCE
