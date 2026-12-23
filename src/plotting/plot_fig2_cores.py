@@ -18,7 +18,6 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
-from matplotlib.patches import Patch
 import numpy as np
 import pandas as pd
 from scipy.signal import detrend, periodogram
@@ -126,46 +125,16 @@ def main() -> None:
         ax_ts = fig.add_axes([0.10, y_bot, 0.47, 0.30])
         ax_rt = fig.add_axes([0.695, y_bot, 0.275, 0.30])
 
-        ax_ts.plot(t, v, color="#243E4D", lw=0.62, zorder=3)
-
-        # Highlight one concrete 2-4 kyr matched window pair on the raw series
-        ex = q[q["metric"] == "2_4"].iloc[0]
-        y0, o0 = float(ex["young"]), float(ex["old"])
-        ax_ts.axvspan(y0, y0 + 24.0, color="#16749B", alpha=0.22, zorder=1)
-        ax_ts.axvspan(o0, o0 + 24.0, color="#C05314", alpha=0.22, zorder=1)
-        ax_ts.axvline(y0, color="#16749B", lw=0.6, ls="--", alpha=0.65, zorder=2)
-        ax_ts.axvline(y0 + 24.0, color="#16749B", lw=0.6, ls="--", alpha=0.65, zorder=2)
-        ax_ts.axvline(o0, color="#C05314", lw=0.6, ls="--", alpha=0.65, zorder=2)
-        ax_ts.axvline(o0 + 24.0, color="#C05314", lw=0.6, ls="--", alpha=0.65, zorder=2)
-
-        p_raw = float(np.exp(ex["log_ratio"]))
-        r24_ex = float(np.exp(ex["log_ratio_per24"]))
-        gap_ex = int(round(float(ex["gap"])))
-        callout = (
-            f"2–4 kyr pair ($\\Delta t={gap_ex}$ kyr; $S$ in cm kyr$^{{-1}}$):\n"
-            f"Young {int(y0)}–{int(y0+24)} ka: $S={ex['sar_young']:.1f}$, $q_{{50}}={ex['p50_young']:.2f}$ kyr\n"
-            f"Old {int(o0)}–{int(o0+24)} ka: $S={ex['sar_old']:.1f}$, $q_{{50}}={ex['p50_old']:.2f}$ kyr\n"
-            f"$P_o/P_y={p_raw:.2f}$, $R_{{24}}={r24_ex:.2f}$"
-        )
-        box_xy = (0.98, 0.05) if i == 0 else (0.02, 0.96)
-        box_ha = "right" if i == 0 else "left"
-        box_va = "bottom" if i == 0 else "top"
-        ax_ts.text(
-            box_xy[0], box_xy[1], callout,
-            transform=ax_ts.transAxes, ha=box_ha, va=box_va,
-            fontsize=6.5, color="#1F2D35", linespacing=1.26,
-            bbox=dict(facecolor="white", edgecolor="#B8C7D1", alpha=0.94, pad=2.3),
-            zorder=5,
-        )
+        ax_ts.plot(t, v, color="#243E4D", lw=0.62)
 
         ax_ts.set_xlim(*sp["xlim"])
         if sp["invert_y"]:
             ax_ts.invert_yaxis()
-        else:
-            ax_ts.set_ylim(-5, 255)
         ax_ts.set_ylabel(sp["ylabel"], fontsize=8.6)
         ax_ts.set_xlabel("Age (ka BP)", fontsize=8.6, labelpad=2)
-        ax_ts.set_title(f"{sp['panels'][0]}  {sp['core_note']}", loc="left", fontsize=9.4, fontweight="bold", pad=4, color="#1F2D35")
+        ax_ts.set_title(sp["panels"][0], loc="left", fontsize=10.2, fontweight="bold", pad=4)
+        ax_ts.text(0.98, 0.94, sp["core_note"], transform=ax_ts.transAxes,
+                   ha="right", va="top", fontsize=8.2, fontweight="bold", color="#243E4D")
         ax_ts.grid(axis="y", lw=0.45, color="#DFE5E8")
         ax_ts.tick_params(length=3, pad=3, width=0.7)
 
@@ -210,13 +179,11 @@ def main() -> None:
 
     fig.legend(
         handles=[
-            Patch(facecolor="#16749B", alpha=0.25, edgecolor="#16749B", label="Example young window (24 kyr)"),
-            Patch(facecolor="#C05314", alpha=0.25, edgecolor="#C05314", label="Example old window (24 kyr)"),
             Line2D([], [], ls="", marker="D", color="#C05314", ms=5.0, label="Core geometric mean"),
             Line2D([], [], lw=1.7, marker="o", color="#16749B", ms=5.2, label="Adjusted proxy estimate (site 95% CI)"),
         ],
-        loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.51, -0.005), fontsize=7.6,
-        columnspacing=1.4, handletextpad=0.5,
+        loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.51, 0.0155), fontsize=8.2,
+        columnspacing=2.0, handletextpad=0.8,
     )
 
     fig.savefig(OUT_DIR / "fig2_core_examples.png", dpi=300, facecolor="white")

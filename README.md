@@ -45,35 +45,37 @@ vertical_mixing_code_data/
 
 ## Environment Setup
 
-- **Python**: `3.10+` (tested with `3.13`)
+- **Python**: `3.10+` (reproduction tested with Python 3.13.0, NumPy 2.2.3, pandas 2.3.1, SciPy 1.15.2, Matplotlib 3.10.0 and Pillow 11.1.0).
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Optional mapping packages (`cartopy`, `geopandas`, `pyogrio`) are listed in `requirements.txt` for high-resolution Robinson coastlines in `src/plotting/plot_fig1_site_map.py`. Without these optional packages, `plot_fig1_site_map.py` still runs using fallback rendering, and the high-resolution final PNG is already included in `outputs/figures/fig1_global_sites.png`.
+The optional mapping packages (`cartopy`, `geopandas`, `pyogrio`) are listed as commented entries in `requirements.txt`. Install them separately for the Robinson map in `src/plotting/plot_fig1_site_map.py`. When the packages or the Natural Earth shapefile used by the script are unavailable, the map uses a longitude–latitude fallback. The final PNG is included in `outputs/figures/fig1_global_sites.png`.
 
 ## Verification & Reproduction
 
 ### 1. Run Automated Data, Invariant & Figure Integrity Tests
-Runs immediately with the bundled files (no external raw archives required):
+Run the tests on a clean copy of the release before downloading external archives or generating additional files. No external raw archives are required:
 
 ```bash
 python -m unittest discover -s tests -v
 python src/analysis/verify_p0.py
 ```
 
-### 2. Recompute Primary Statistical Tables Directly from Bundled `pairs.csv`
-Reviewers can recompute all primary statistical tables (`bands.csv`, `within_gap.csv`, `within_sensitivity.csv`, `sar_scaling.csv`, `sar_leverage_2_4.csv`, `sar_bins.csv`, `mixed_layer_fit.json`, `freq_contrasts.csv`, `proxy_estimates.csv`, `proxy_contrasts.csv`, `wls_decomposition.csv`, `subset_robustness.csv`, `stage_stratified.csv`) directly from the bundled `data/processed/pairs.csv` without downloading raw archives or overwriting bundled files:
+### 2. Recompute Primary Statistical Tables from Bundled Processed Data
+Reviewers can recompute all primary statistical tables (`bands.csv`, `within_gap.csv`, `within_sensitivity.csv`, `sar_scaling.csv`, `sar_leverage_2_4.csv`, `sar_loo_2_4.csv`, `sar_bins.csv`, `sar_depth_stratified.csv`, `mixed_layer_fit.json`, `freq_contrasts.csv`, `proxy_estimates.csv`, `proxy_sensitivity.csv`, `proxy_contrasts.csv`, `wls_decomposition.csv`, `subset_robustness.csv`, `stage_stratified.csv`) from the bundled `data/processed/pairs.csv`, `pairs_same_window_neighbors.csv`, and `site_metadata.csv` without downloading raw archives or overwriting bundled files:
 
 ```bash
 python src/analysis/recompute_from_pairs.py --out-dir outputs/recomputed_check --verify
 ```
 
+The `--verify` option prints differences from the bundled headline estimates.
+
 *(Note: Recomputing the PalMod 100-member age-model ensemble rows in Table S3 / `palmod_ensemble_v2.csv` requires the raw PalMod ensemble `.lpd` files and `raw_series_cache.pkl` produced by step 4 below.)*
 
-### 3. Regenerate Manuscript Figures from Bundled Processed Tables
-These scripts reproduce the exact final manuscript figures directly from `data/processed/`:
+### 3. Regenerate Manuscript Figures
+Figures 1, 3–5 and S1 can be regenerated directly from `data/processed/`. Rendering may vary with the software and font environment:
 
 ```bash
 python src/plotting/plot_fig1_site_map.py
@@ -85,16 +87,18 @@ python src/plotting/plot_figS1_climate_stages.py
 
 Notes:
 - `outputs/figures/fig1_global_sites.png` through `fig5_frequency_and_sensitivity.png` and `figS1_climate_stages.png` are the exact final PNGs accompanying the manuscript.
-- `src/plotting/plot_fig2_cores.py` reads the raw PANGAEA text files for MD01-2380 (`PANGAEA.983460`) and GeoB4317-2 (`PANGAEA.184609`) from `data/raw/pangaea_global_cache/`.
+- Figure 2 also requires the raw PANGAEA text files for MD01-2380 (`PANGAEA.983460`) and GeoB4317-2 (`PANGAEA.184609`) in `data/raw/pangaea_global_cache/`. Once these are available, run `python src/plotting/plot_fig2_cores.py`. The script independently checks the window power ratios against the bundled pairs before rendering the final Figure 2 layout.
 
 ### 4. Full Pipeline Rebuild from Original External Archives
-After placing the unmodified PANGAEA downloads, `PalMod2_0_0.zip`, and the required PalMod age-model ensemble files (`data/raw/palmod/ensembles/*.lpd`) under `data/raw/` (see [`data/raw/README.md`](data/raw/README.md)):
+In a separate working copy, after placing all 1,127 unmodified PANGAEA downloads, `PalMod2_0_0.zip`, and the required PalMod age-model ensemble files (`data/raw/palmod/ensembles/*.lpd`) under `data/raw/` (see [`data/raw/README.md`](data/raw/README.md)):
 
 ```bash
 python src/analysis/rebuild_raw.py
 python src/analysis/stats_core.py
 python src/analysis/verify_p0.py
 ```
+
+This rebuild writes new processed tables and the raw-series cache. Confirm that `stats_core.py` runs the PalMod 100-member ensemble check without reporting that the ensemble inputs were skipped.
 
 ## License
 
